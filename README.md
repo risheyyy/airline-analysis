@@ -1,4 +1,3 @@
-# airline-analysis
 # Indian Airlines Analytics Dashboard
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
@@ -6,6 +5,8 @@
 ![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Cleaning-217346)
 ![Excel](https://img.shields.io/badge/Excel-Dataset-217346?logo=microsoftexcel&logoColor=white)
 ![Kaggle](https://img.shields.io/badge/Data-Kaggle-20BEFF?logo=kaggle&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Querying-4479A1?logo=postgresql&logoColor=white)
+![Figma](https://img.shields.io/badge/Design-Figma-F24E1E?logo=figma&logoColor=white)
 
 An interactive **Power BI** project that analyses airline performance, passenger trends, routes and profitability across five Indian airlines: **Air India, IndiGo, Akasa Air, SpiceJet and Star Air**.
 
@@ -45,6 +46,7 @@ The dashboard is built to answer questions an airline analyst or manager would a
 
 ## Data Cleaning (Power Query)
 
+- Explored and queried the data using **SQL** to understand its structure and check quality
 - Loaded the raw Excel data into Power Query
 - Corrected column data types (dates, numbers, text)
 - Removed duplicates, blanks and null values
@@ -54,6 +56,12 @@ The dashboard is built to answer questions an airline analyst or manager would a
 ## Images Sheet
 
 Power BI cannot pull logos or aircraft pictures from the raw dataset, so a separate **Aircraft_Images** sheet was created in Excel with one image URL per airline. It is linked to the flight data, so the aircraft picture on the dashboard changes automatically when an airline is selected.
+
+---
+
+## Dashboard Design (Figma)
+
+The dashboard layout, colour theme and visual style were first designed in **Figma**, then recreated in Power BI. This includes the header, airline tabs, KPI cards, chart containers and the overall orange and navy branding, so the report looks like a polished product rather than a default Power BI page.
 
 ---
 
@@ -71,6 +79,7 @@ Power BI cannot pull logos or aircraft pictures from the raw dataset, so a separ
 
 | Measure | Purpose |
 |---------|---------|
+| Total Passengers | Total number of passengers for the selected airline |
 | Seat Capacity | Passenger capacity of the selected airline |
 | CO2 Per Passenger | Average CO2 emitted per passenger (kg) |
 | Fuel Consumption | Fuel efficiency figure |
@@ -152,7 +161,7 @@ airline-analysis/
 
 ## Skills Demonstrated
 
-`Power BI` · `Data Visualisation` · `Data Cleaning` · `Power Query` · `DAX` · `Data Modelling` · `Excel` · `Dashboard Design` · `Business Analysis` · `Data Storytelling`
+`Power BI` · `Data Visualisation` · `Data Cleaning` · `Power Query` · `DAX` · `SQL` · `Data Modelling` · `Excel` · `Figma` · `UI/UX Design` · `Dashboard Design` · `Business Analysis` · `Data Storytelling`
 
 ---
 
